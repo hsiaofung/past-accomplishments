@@ -8,7 +8,7 @@
   - Appointed as Frontend Leader, leading a team of 3 members (including Eric and Connie) in AMEX Web frontend development.
   - Established a dedicated GitLab frontend repository and implemented AMEX frontend Scrum process (including Daily Report mechanism).
   - Responsible for task assignment, planning, and tracking, successfully managing multiple parallel Feature Branches and ensuring smooth integration.
-  - Authored over 15 API specification documents, closely collaborated with the backend team to coordinate delivery timelines, resolved more than 30 integration issues, and accelerated overall project progress.
+  - Authored over 60 API specification documents, closely collaborated with the backend team to coordinate delivery timelines, resolved numerous integration issues, and accelerated overall project progress.
 
 - **Complete Development of Custom Role Management System**: Led the development of core RBAC functionality in the Admin module, including:
   - Creation, editing, deletion, privilege assignment, role name duplication check, and display optimization (capitalization, color tagging, description length limits, etc.).
@@ -88,7 +88,7 @@ In the AMEX project, demonstrated excellent leadership by not only developing co
 **3. Senior-level Capability Summary**  
 In the superMEC project, not only developed core architecture and multiple business modules from scratch but also demonstrated leadership by successfully integrating outsourced vendors and internal backend while managing project timelines to meet business exhibition needs. Possesses comprehensive Senior capabilities in architecture design, cross-team integration, and project execution.
 
-### 2025–2026 (Recent Major Contributions)
+### 2025–2026 (Recent Major Contributions - SCC)
 
 **1. Main Functions and Work Items**
 
@@ -166,5 +166,5 @@ Evolved from basic framework to domain-specific features (Manufacturing / 5G / L
 **2. Impact**  
 Laid a solid foundation for UI/UX consistency and multi-module core architecture, providing a stable base for subsequent advanced features such as liquid cooling, RBAC, and analytics.
 
-**Senior-level Capability Summary**  
-Long-term leadership in end-to-end development across multiple complex domains (Liquid Cooling Management, RBAC, Pod Editing, Performance Metrics, Task Workflow). Possesses strong systematic thinking, cross-module refactoring experience, and the ability to consistently deliver high-quality features in a high-pressure Scrum environment. Excels at transforming requirements into maintainable architectures and systematically reducing technical debt.
+**Senior-level Capability Summary**
+Long-term leadership in end-to-end development across multiple complex domains (Liquid Cooling Management, RBAC, Pod Editing, Task Workflow, Performance Metrics). This period’s contributions covered **over 350 tickets**, with more than **1,200 commits** merged, and successfully drove **over 25 long-term feature branches** into the mainline. Possesses strong systematic thinking, cross-module refactoring expertise, and consistent high-quality delivery in a high-pressure Scrum environment. Excels at transforming requirements into maintainable architectures and systematically reducing technical debt.
