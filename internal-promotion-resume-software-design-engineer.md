@@ -13,7 +13,7 @@ Software Design Engineer with over six years of experience at Super Micro Comput
 
 Experienced in Angular and TypeScript-based application development, frontend architecture, API integration, UI/UX collaboration, and code refactoring. Contributed to multiple complex product domains including Compute, Liquid Cooling, RBAC, Workflow, Monitoring, Power Management, and Network Management.
 
-During the AMEX project, served as **Frontend Leader of a three-person frontend team**, responsible for development planning, task assignment, development coordination, and cross-functional collaboration with Backend, UX, QA, and PM teams.
+Experienced in leveraging and adapting the SCC frontend architecture for different product and customer requirements, including the superMEC Edge Server platform and the customized AMEX Web Management Platform. Demonstrated frontend leadership through coordinating outsourced development resources for superMEC and leading a three-person frontend team for AMEX under tight project schedules.
 
 ---
 
